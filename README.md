@@ -31,6 +31,4 @@ I created this repository to improve my programming skills and practice Java.
 Maran Mean
 First-Year IT Student
 
-Maran Mean
-
 First-Year IT Student
